@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最新情報｜Pinoeight（ピノエイト）</title>
+<meta name="description" content="Pinoeightのプレスリリースとコラムの一覧。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="demo-note">これはリニューアル検討用のデモサイトです。掲載内容は確認中のものを含みます。</div>
+<header><div class="wrap header-in">
+<a class="logo" href="index.html"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 2 L19 10 H15.5 L20 15.5 H13.6 V22 H10.4 V15.5 H4 L8.5 10 H5 Z" fill="#162345"/></svg>Pinoeight</a>
+<nav class="main"><a href="about.html">About us</a><a href="service.html">Service</a><a href="news.html">News</a><a href="contact.html">Contact</a></nav>
+<a class="btn" href="contact.html">お問い合わせ</a>
+</div></header>
+
+<section><div class="wrap">
+<div class="sec-head"><div class="en">NEWS</div><h2>最新情報</h2>
+<p>プレスリリースとコラムを混在表示しています。種類で絞り込みできます。</p></div>
+
+<div class="filter">
+<button class="on" data-f="all">すべて</button>
+<button data-f="pr">プレスリリース</button>
+<button data-f="col">コラム</button>
+</div>
+
+<div class="news-list" id="list">
+<div class="news-item" data-t="col"><time>2026.12.15</time><span class="badge col">コラム</span><a href="column-solopreneur.html">AIソロプレナーがつくる社会</a></div>
+<div class="news-item" data-t="col"><time>2026.12.15</time><span class="badge col">コラム・事例</span><a href="column-kushikatsu.html">事例：串カツ田中×ヒカル、「無限串」の販売・開発責任者という請け負い方</a></div>
+<div class="news-item" data-t="col"><time>2026.12.15</time><span class="badge col">コラム・事例</span><a href="column-dermaroller.html">事例：Dermaroller Japan×ヒカル、タイアップで約2,900本を売るまで</a></div>
+<div class="news-item" data-t="pr"><time>2026.12.11</time><span class="badge pr">PR</span><a href="pr-kushikatsu.html">串カツ田中「無限串シリーズ」販売・開発責任者に就任！自ら開発した新味を2027年2月1日より全国の串カツ田中で販売開始</a></div>
+<div class="news-item" data-t="pr"><time>2025.09.08</time><span class="badge pr">PR</span><a href="https://pino8.jp/news">別府温泉を浴びる大型音楽フェス「BOB2025」密着動画を公開（現行サイト）</a></div>
+<div class="news-item" data-t="pr"><time>2025.07.22</time><span class="badge pr">PR</span><a href="https://pino8.jp/news">ホリエモンが実行委員長を務める音楽フェスのPR動画が3日間で15万再生突破（現行サイト）</a></div>
+<div class="news-item" data-t="pr"><time>2025.06.30</time><span class="badge pr">PR</span><a href="https://pino8.jp/news">ヒカルと串カツ田中がタッグを組んだ「無限串」キャンペーンを開催（現行サイト）</a></div>
+</div>
+</div></section>
+
+<footer><div class="wrap foot-in">
+<div><div style="font-weight:700;color:#fff;font-size:16px;margin-bottom:8px">Pinoeight株式会社</div>
+〒150-0002 東京都渋谷区渋谷3-10-13 TOKYU REIT渋谷Rビル4階<br>info@pino8.jp</div>
+<div><a href="about.html">About us</a>　<a href="service.html">Service</a>　<a href="news.html">News</a>　<a href="contact.html">Contact</a><br><br>© 2026 Pinoeight Inc.</div>
+</div></footer>
+<script>
+document.querySelectorAll('.filter button').forEach(function(b){
+b.addEventListener('click',function(){
+document.querySelectorAll('.filter button').forEach(function(x){x.classList.remove('on')});
+b.classList.add('on');
+var f=b.getAttribute('data-f');
+document.querySelectorAll('#list.news-item').forEach(function(it){
+it.style.display=(f==='all'||it.getAttribute('data-t')===f)?'flex':'none';
+});
+});
+});
+</script>
+</body>
+</html>
