@@ -132,7 +132,7 @@ button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
 .phil-grid{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;gap:24px 40px;border-top:1px solid var(--ink);padding-top:22px}
 .phil-lbl{font-family:var(--en);font-size:12px;line-height:1.6;letter-spacing:.16em;display:flex;gap:14px;align-items:center;align-self:start;padding-top:6px}
 .phil-lbl::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
-.phil-body{max-width:46em;word-break:auto-phrase}
+.phil-body{max-width:46em}
 .phil-lead{font-size:clamp(23px,2.9vw,40px);font-weight:700;line-height:1.75;letter-spacing:.04em;color:var(--navy)}
 .phil-text{margin-top:clamp(32px,4vw,52px);padding-top:clamp(28px,3vw,40px);border-top:1px solid var(--line);font-size:clamp(15.5px,1.35vw,18px);line-height:2.25;letter-spacing:.05em;max-width:40em}
 
@@ -557,9 +557,4 @@ button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
 .foot-brand .logo-full{background:transparent;border-radius:0;padding:0}
 .foot-brand .logo-dark{display:none}
 .foot-brand .logo-white{display:block}
-
-/* philosophy lead: keep on one line on wide screens (Kaz, 2026-12-15) */
-@media (min-width:1101px){
-  .phil-lead{white-space:nowrap;font-size:clamp(20px,1.7vw,25px)}
-}
 .portrait img{width:100%;height:100%;object-fit:cover;display:block}
