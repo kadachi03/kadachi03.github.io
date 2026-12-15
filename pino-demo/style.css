@@ -558,3 +558,8 @@ button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
 .foot-brand .logo-dark{display:none}
 .foot-brand .logo-white{display:block}
 .portrait img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* no rule line directly under section headings (Kaz, 2026-12-15) */
+.svc-list,.stats,.mvv,.outline,.news-all,.values,.related .rel-grid{border-top:0}
+.pillars{border-top:0}
+.svc-block:first-of-type{border-top:0}
