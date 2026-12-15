@@ -557,3 +557,8 @@ button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
 .foot-brand .logo-full{background:transparent;border-radius:0;padding:0}
 .foot-brand .logo-dark{display:none}
 .foot-brand .logo-white{display:block}
+
+/* philosophy lead: keep on one line on wide screens (Kaz, 2026-12-15) */
+@media (min-width:1101px){
+  .phil-lead{white-space:nowrap;font-size:clamp(20px,1.7vw,25px)}
+}
