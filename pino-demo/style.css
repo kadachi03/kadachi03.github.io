@@ -548,3 +548,8 @@ button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
 .site-header.is-scrolled .logo-dark{display:block}
 .site-header.is-scrolled .logo-white{display:none}
 .foot-brand .logo-white{display:none}
+
+/* Footer logo: white version directly on navy, no chip */
+.foot-brand .logo-full{background:transparent;border-radius:0;padding:0}
+.foot-brand .logo-dark{display:none}
+.foot-brand .logo-white{display:block}
