@@ -542,3 +542,9 @@ button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
 .site-header .logo-full{filter:brightness(0) invert(1)}
 .site-header.is-scrolled .logo-full{filter:none}
 .nav-open .site-header .logo-full{filter:brightness(0) invert(1)}
+
+/* Header logo swap: white on navy header, navy on white scrolled header */
+.site-header .logo-dark{display:none}
+.site-header.is-scrolled .logo-dark{display:block}
+.site-header.is-scrolled .logo-white{display:none}
+.foot-brand .logo-white{display:none}
