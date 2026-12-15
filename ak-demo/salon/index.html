@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>ご予約 — Voyage いと</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Hiragino Kaku Gothic ProN','Noto Sans JP',sans-serif;background:#faf7f1;color:#14304a}
+a{color:inherit}
+.page-head{position:relative;background:url(../assets/sea_calm.jpg) center 38%/cover no-repeat}
+.page-head::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(250,247,241,.72),rgba(250,247,241,.18))}
+.ph-inner{position:relative;max-width:1080px;margin:0 auto;padding:26px 24px 44px}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:Georgia,serif;letter-spacing:.28em;font-size:15px;color:#0d2a44}
+.logo .ito{font-family:'Hiragino Mincho ProN','Yu Mincho',serif;letter-spacing:.18em}
+nav{font-size:12px;letter-spacing:.14em;display:flex;gap:22px}
+nav a{color:#0d2a44;text-decoration:none}
+nav a.current{border-bottom:1px solid #14304a;padding-bottom:2px}
+h1{font-family:'Hiragino Mincho ProN','Yu Mincho',serif;font-size:30px;font-weight:600;color:#0d2a44}
+.head-sub{margin-top:8px;font-size:13px;color:#14304a}
+.notice{max-width:1080px;margin:22px auto 0;padding:0 24px}
+.notice div{background:#fff;border:1px solid #d9c7a7;border-radius:10px;padding:12px 16px;font-size:12.5px;line-height:1.9}
+main{max-width:1080px;margin:0 auto;padding:30px 24px 70px}
+.steps{display:flex;gap:8px;margin-bottom:30px;flex-wrap:wrap}
+.step{flex:1;min-width:150px;background:#fff;border-radius:10px;padding:12px 14px;font-size:12.5px;box-shadow:0 1px 6px rgba(20,48,74,.06)}
+.step b{display:block;font-size:11px;letter-spacing:.2em;color:#5a6b7a;margin-bottom:4px}
+h2{font-family:'Hiragino Mincho ProN','Yu Mincho',serif;font-size:20px;margin:38px 0 14px}
+h2:first-of-type{margin-top:0}
+.menus{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.menu{background:#fff;border:2px solid transparent;border-radius:12px;padding:16px;cursor:pointer;box-shadow:0 1px 6px rgba(20,48,74,.06)}
+.menu.selected{border-color:#35a6cf}
+.menu h3{font-size:15px;margin-bottom:6px}
+.menu p{font-size:12px;line-height:1.8;color:#5a6b7a}
+.menu .price{margin-top:8px;font-size:12.5px;color:#14304a}
+.cal-wrap{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(max-width:720px){.cal-wrap{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:12px;padding:18px;box-shadow:0 1px 6px rgba(20,48,74,.06)}
+.cal-title{font-size:14px;margin-bottom:10px;letter-spacing:.08em}
+table.cal{width:100%;border-collapse:collapse;font-size:13px;text-align:center}
+table.cal th{color:#5a6b7a;font-weight:normal;padding:6px 0;font-size:11.5px}
+table.cal td{padding:7px 0;border-radius:8px;cursor:pointer}
+table.cal td.off{color:#c3ccd4;cursor:default}
+table.cal td.full{color:#c3ccd4}
+table.cal td.sel{background:#14304a;color:#fff}
+table.cal td .mark{display:block;font-size:10px;color:#35a6cf}
+table.cal td.full .mark{color:#c3ccd4}
+table.cal td.sel .mark{color:#a9ded2}
+.slots{display:flex;flex-wrap:wrap;gap:8px}
+.slot{border:1px solid #b9cbd8;border-radius:999px;padding:8px 16px;font-size:13px;cursor:pointer;background:#fff}
+.slot.sel{background:#14304a;color:#fff;border-color:#14304a}
+.slot.full{color:#c3ccd4;border-color:#e2e8ec;cursor:default;text-decoration:line-through}
+form .row{margin-bottom:16px}
+label{display:block;font-size:12.5px;margin-bottom:6px;color:#3c5468}
+input[type=text],input[type=tel],input[type=email],textarea{width:100%;border:1px solid #b9cbd8;border-radius:8px;padding:11px 12px;font-size:14px;background:#fff;font-family:inherit}
+textarea{min-height:90px}
+.submit{display:block;width:100%;background:#14304a;color:#fff;border:none;font-size:14px;letter-spacing:.12em;padding:15px;border-radius:999px;cursor:pointer;margin-top:8px}
+.line-btn{display:block;text-align:center;margin-top:14px;background:#06c755;color:#fff;font-size:13.5px;padding:13px;border-radius:999px;text-decoration:none}
+.notes{font-size:12px;line-height:2;color:#5a6b7a;margin-top:18px}
+.mock-tag{font-size:11px;color:#8a99a5;letter-spacing:.15em}
+.demo-msg{display:none;margin-top:12px;text-align:center;font-size:12.5px;color:#14304a}
+.demo-msg.show{display:block}
+footer{background:#14304a;color:#cfdde8;padding:34px 24px;text-align:center;font-size:12px;letter-spacing:.15em}
+@media(max-width:400px){header{gap:12px}.logo{letter-spacing:.2em}nav{gap:14px;letter-spacing:.1em}}
+</style></head><body>
+<div class="page-head"><div class="ph-inner">
+<header><div class="logo">Voyage <span class="ito">いと</span></div>
+<nav><a href="./" class="current">Salon</a><a href="../dx/">DX</a><a href="../#company">About</a></nav></header>
+<div style="margin-top:34px;font-size:11px;letter-spacing:.32em;color:#3d7ea6;">NAIL SALON</div>
+<h1 style="margin-top:10px;">ご予約</h1>
+<p class="head-sub">完全予約制のプライベートサロンです。</p>
+</div></div>
+<div class="notice"><div>現在、開業準備中です。このページは予約画面のモックアップで、実際の予約はまだ受け付けていません。開業時はモニター募集からご案内します。</div></div>
+<main>
+<div class="steps">
+<div class="step"><b>STEP 1</b>メニューと日時を選ぶ</div>
+<div class="step"><b>STEP 2</b>お客様情報を入力</div>
+<div class="step"><b>STEP 3</b>内容を確認して送信</div>
+</div>
+
+<h2>メニュー</h2>
+<div class="menus">
+<div class="menu selected"><h3>ネイルケア</h3><p>爪の形を整え、甘皮ケアと保湿まで。色をのせない方にも。</p><div class="price">約60分 ／ 料金は開業時に掲載</div></div>
+<div class="menu"><h3>カラー</h3><p>ケア＋ワンカラー。日常に馴染む色選びをお手伝いします。</p><div class="price">約90分 ／ 料金は開業時に掲載</div></div>
+<div class="menu"><h3>フットケア</h3><p>足の爪と角質のケア。サンダルの季節の前に。</p><div class="price">約60分 ／ 料金は開業時に掲載</div></div>
+<div class="menu"><h3>福祉ネイル（出張）</h3><p>施設・ご自宅への出張相談。まずはお問い合わせください。</p><div class="price">要相談</div></div>
+</div>
+
+<h2>日時</h2>
+<div class="cal-wrap">
+<div class="card"><div class="cal-title">2027年 4月 <span class="mock-tag">（ダミー表示）</span></div>
+<table class="cal"><tr><th>日</th><th>月</th><th>火</th><th>水</th><th>木</th><th>金</th><th>土</th></tr>
+<tr><td class="off"></td><td class="off"></td><td class="off"></td><td class="off"></td><td>1<span class="mark">○</span></td><td>2<span class="mark">○</span></td><td>3<span class="mark">△</span></td></tr>
+<tr><td class="full">4<span class="mark">休</span></td><td class="full">5<span class="mark">休</span></td><td>6<span class="mark">○</span></td><td>7<span class="mark">○</span></td><td>8<span class="mark">○</span></td><td>9<span class="mark">△</span></td><td class="sel">10<span class="mark">○</span></td></tr>
+<tr><td class="full">11<span class="mark">休</span></td><td class="full">12<span class="mark">休</span></td><td>13<span class="mark">○</span></td><td>14<span class="mark">△</span></td><td>15<span class="mark">○</span></td><td>16<span class="mark">○</span></td><td>17<span class="mark">○</span></td></tr>
+<tr><td class="full">18<span class="mark">休</span></td><td class="full">19<span class="mark">休</span></td><td>20<span class="mark">○</span></td><td>21<span class="mark">○</span></td><td>22<span class="mark">△</span></td><td>23<span class="mark">○</span></td><td>24<span class="mark">○</span></td></tr>
+<tr><td class="full">25<span class="mark">休</span></td><td class="full">26<span class="mark">休</span></td><td>27<span class="mark">○</span></td><td>28<span class="mark">○</span></td><td>29<span class="mark">○</span></td><td>30<span class="mark">○</span></td><td></td></tr>
+</table></div>
+<div class="card"><div class="cal-title">時間（4月10日の例）</div>
+<div class="slots">
+<span class="slot">11:00</span><span class="slot sel">13:00</span><span class="slot">15:00</span>
+</div>
+<p class="notes">○ 空きあり ／ △ 残りわずか ／ 休 定休日<br>定休日は日曜・月曜。1日3枠（11:00／13:00／15:00）の完全予約制です。</p>
+</div>
+</div>
+
+<h2>お客様情報</h2>
+<form id="reserve-form">
+<div class="row"><label>お名前</label><input type="text" placeholder="例）山田 花子"></div>
+<div class="row"><label>電話番号</label><input type="tel" placeholder="例）090-0000-0000"></div>
+<div class="row"><label>メールアドレス</label><input type="email" placeholder="例）hanako@example.jp"></div>
+<div class="row"><label>ご要望・気になること（任意）</label><textarea placeholder="爪のお悩み、アレルギー、ご希望の色など"></textarea></div>
+<button class="submit" type="submit">この内容で確認する</button>
+<p class="demo-msg" role="status">デモのため送信できません</p>
+<a class="line-btn" href="#">LINEで予約・相談する（開業時に有効化）</a>
+</form>
+<p class="notes">・完全予約制です。訪問先のご住所は、ご予約の際にお伺いします。<br>・キャンセル・変更は前日までにご連絡ください（ポリシーの文案は開業時に確定）。<br>・体調が優れない場合は、無理のない範囲で日程変更をご相談ください。</p>
+</main>
+<footer>Voyage いと — © 合同会社AK</footer>
+<script>
+document.querySelectorAll('.menu').forEach(function(m){m.addEventListener('click',function(){document.querySelectorAll('.menu').forEach(function(x){x.classList.remove('selected')});m.classList.add('selected');});});
+document.querySelectorAll('.slot:not(.full)').forEach(function(s){s.addEventListener('click',function(){document.querySelectorAll('.slot').forEach(function(x){x.classList.remove('sel')});s.classList.add('sel');});});
+document.querySelectorAll('table.cal td:not(.off):not(.full)').forEach(function(d){d.addEventListener('click',function(){document.querySelectorAll('table.cal td').forEach(function(x){x.classList.remove('sel')});d.classList.add('sel');});});
+document.getElementById('reserve-form').addEventListener('submit',function(e){e.preventDefault();document.querySelector('.demo-msg').classList.add('show');});
+document.querySelector('.line-btn').addEventListener('click',function(e){e.preventDefault();});
+</script>
+</body></html>
