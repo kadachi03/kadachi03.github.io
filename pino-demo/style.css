@@ -48,6 +48,9 @@ button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
 .header-in{max-width:var(--max);margin:0 auto;padding:0 var(--pad);height:var(--head-h);display:flex;align-items:center;gap:44px}
 .logo{display:inline-flex;align-items:center;gap:11px;text-decoration:none;color:inherit}
 .logo svg{width:30px;height:30px;flex:none}
+.logo-mark{display:block;width:38px;height:38px;flex:none;border-radius:50%;background:#fff;object-fit:contain}
+.site-header .logo-mark{box-shadow:0 0 0 2px #fff}
+.site-header.is-scrolled .logo-mark{box-shadow:none}
 .logo .mark-bg{fill:currentColor}
 .logo .word{font-family:var(--en);font-weight:700;font-size:22px;letter-spacing:-.01em;line-height:1}
 .gnav{margin-left:auto;display:flex;gap:38px}
@@ -109,6 +112,29 @@ button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
 .scroll-cue{display:flex;flex-direction:column;align-items:center;gap:12px;font-family:var(--en);font-size:10px;letter-spacing:.2em;color:rgba(255,255,255,.6);writing-mode:vertical-rl}
 .scroll-cue::after{content:"";width:1px;height:56px;background:linear-gradient(var(--gold),var(--gold)) no-repeat 0 0/1px 40%,rgba(255,255,255,.2);animation:cue 2.4s var(--ease) infinite}
 @keyframes cue{0%{background-position:0 -60%}100%{background-position:0 220%}}
+
+/* hero photo */
+.hero.has-photo{background:var(--navy-dd)}
+.hero-photo{position:absolute;inset:0;z-index:0;pointer-events:none}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:22% 30%;display:block}
+.hero-photo::after{content:"";position:absolute;inset:0;background:
+  linear-gradient(to top,rgba(10,17,36,.96) 0%,rgba(15,25,49,.86) 30%,rgba(22,35,69,.38) 58%,rgba(22,35,69,.18) 76%,rgba(10,17,36,.55) 100%),
+  linear-gradient(90deg,rgba(22,35,69,.25) 0%,rgba(22,35,69,0) 45%,rgba(22,35,69,.35) 100%)}
+.has-photo .hero-cols{z-index:1}
+.has-photo .hero-cols i{border-color:rgba(255,255,255,.05)}
+.has-photo .hero-title{text-shadow:0 2px 40px rgba(10,17,36,.35)}
+.has-photo .hero-meta{color:rgba(255,255,255,.78)}
+.js .hero-photo img{transform:scale(1.06);opacity:0;animation:photoin 2.2s var(--ease) .05s forwards}
+@keyframes photoin{to{transform:none;opacity:1}}
+
+/* ---------- Philosophy (top) ---------- */
+.philosophy{position:relative;overflow:hidden}
+.phil-grid{display:grid;grid-template-columns:minmax(150px,1fr) 3fr;gap:24px 40px;border-top:1px solid var(--ink);padding-top:22px}
+.phil-lbl{font-family:var(--en);font-size:12px;line-height:1.6;letter-spacing:.16em;display:flex;gap:14px;align-items:center;align-self:start;padding-top:6px}
+.phil-lbl::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.phil-body{max-width:46em;word-break:auto-phrase}
+.phil-lead{font-size:clamp(23px,2.9vw,40px);font-weight:700;line-height:1.75;letter-spacing:.04em;color:var(--navy)}
+.phil-text{margin-top:clamp(32px,4vw,52px);padding-top:clamp(28px,3vw,40px);border-top:1px solid var(--line);font-size:clamp(15.5px,1.35vw,18px);line-height:2.25;letter-spacing:.05em;max-width:40em}
 
 /* intro animation */
 .js .hero-title .ln > span{transform:translateY(108%);animation:rise 1.4s var(--ease) forwards}
@@ -250,7 +276,8 @@ button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
 .site-footer{background:var(--navy-dd);color:rgba(255,255,255,.74);font-size:13px;line-height:1.9}
 .foot-in{max-width:var(--max);margin:0 auto;padding:80px var(--pad) 36px}
 .foot-top{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:48px;padding-bottom:64px}
-.foot-brand .logo{color:#fff;margin-bottom:26px}
+.foot-brand .logo{color:#fff;margin-bottom:26px;gap:14px}
+.foot-brand .logo-mark{width:56px;height:56px;padding:5px;background:#fff;border-radius:50%;box-sizing:border-box}
 .foot-brand .co{color:#fff;font-weight:500;font-size:15px;margin-bottom:6px}
 .foot-brand a{text-decoration:none}
 .foot-brand a:hover{color:#fff}
@@ -417,6 +444,7 @@ button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
   *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
   .js .rv{opacity:1;transform:none}
   .js .draw .pine-line{stroke-dashoffset:0}
+  .js .hero-photo img{opacity:1;transform:none}
   html{scroll-behavior:auto}
 }
 
@@ -437,6 +465,11 @@ button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
   .hero-foot{grid-template-columns:1fr;gap:18px}
   .scroll-cue{display:none}
   .hero-pine{right:-30%;top:4%;bottom:auto;height:auto;width:88vw;max-width:none;opacity:.42}
+  .hero-photo img{object-position:33% 20%}
+  .hero-photo::after{background:linear-gradient(to top,rgba(10,17,36,.97) 0%,rgba(15,25,49,.9) 38%,rgba(22,35,69,.35) 64%,rgba(22,35,69,.12) 80%,rgba(10,17,36,.5) 100%)}
+  .phil-grid{grid-template-columns:1fr}
+  .has-photo .hero-cols{display:none}
+  .logo-mark{width:34px;height:34px}
   .hero-cols{grid-template-columns:repeat(2,1fr)}
   .hero-cols i:nth-child(n+3){display:none}
   .sec-head,.statement-wrap,.mvv-row,.svc-intro,.svc-block,.article{grid-template-columns:1fr}
@@ -496,4 +529,6 @@ button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
   .cover .c-fig small{font-size:13px}
   .drawer nav a{font-size:32px}
   .statement{font-size:13vw}
+  .phil-lead{font-size:21px;line-height:1.8}
+  .phil-text{font-size:15px;line-height:2.1}
 }
