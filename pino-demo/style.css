@@ -176,7 +176,11 @@ button,input,textarea{font:inherit;color:inherit;letter-spacing:inherit}
 .pillar:hover::before{width:100%}
 .pillar .p-no{font-family:var(--en);font-size:12px;letter-spacing:.16em;color:var(--mut)}
 .pillar .p-ico{width:52px;height:52px;margin:34px 0 28px;color:var(--navy)}
-.pillar .p-ico *{fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.pillar .p-ico *{fill:none;stroke:currentColor;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.pillar .p-ico .sub{opacity:.38}
+.pillar .p-ico .soft{fill-opacity:.55}
+.pillar .p-ico .acc{fill:var(--gold);stroke:none;transition:transform .8s var(--ease);transform-box:fill-box;transform-origin:center}
+.pillar:hover .p-ico .acc{transform:scale(1.12)}
 .pillar h3{font-size:clamp(17px,1.4vw,20px);font-weight:700;letter-spacing:.06em;line-height:1.5;margin-bottom:16px}
 .pillar .p-en{display:block;font-family:var(--en);font-size:11px;font-weight:500;letter-spacing:.16em;color:var(--gold);margin-bottom:8px;text-transform:uppercase}
 .pillar p{font-size:14.5px;color:#3c4357;line-height:2.05}
